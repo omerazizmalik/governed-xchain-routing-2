@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. Please also cite the article once it is published."
+title: "Governance-bounded cross-chain routing for multi-chain Layer-2 networks: simulator, routers and experiment code"
+version: 1.1.0
+date-released: 2026-12-20
+license: MIT
+type: software
+authors:
+  - family-names: Aziz
+    given-names: Omer
+    affiliation: "National University of Modern Languages, Islamabad, Pakistan"
+    orcid: "https://orcid.org/0000-0002-9869-5212"
+  - family-names: Farooq
+    given-names: Muhammad Shoaib
+    affiliation: "University of Management and Technology, Lahore, Pakistan"
+    orcid: "https://orcid.org/0000-0002-4095-8868"
+  - family-names: Shaheen
+    given-names: Momina
+    affiliation: "University of Roehampton, London, UK"
+    orcid: "https://orcid.org/0000-0001-9424-9787"
+keywords:
+  - cross-chain interoperability
+  - blockchain bridges
+  - decentralized governance
+  - safety shield
+  - Layer-2 blockchain
+  - digital heritage
+abstract: >-
+  Slot-level simulator of three Layer-2 chains and eleven bridges with a voted governance rule set,
+  tighten-only guardian, timelock with veto and a shield enforcing a per-epoch exposure budget; heuristic,
+  clairvoyant and learned routers; and the scripts and raw results of the router comparison and the
+  governance experiments.

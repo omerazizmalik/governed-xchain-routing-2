@@ -1,0 +1,362 @@
+{
+ "capture_tl30_veto60_late": {
+  "latency": {
+   "0": {
+    "sent": 108,
+    "delivered": 82,
+    "median": 3.347395896911621,
+    "p95": 3.4987597465515137,
+    "max": 4.037313938140869
+   },
+   "1": {
+    "sent": 55,
+    "delivered": 55,
+    "median": 2.980680465698242,
+    "p95": 3.159245014190674,
+    "max": 3.178835391998291
+   },
+   "2": {
+    "sent": 120,
+    "delivered": 120,
+    "median": 2.1096843481063843,
+    "p95": 4.014461040496826,
+    "max": 4.103275299072266
+   }
+  },
+  "epochs": {
+   "n": 8,
+   "over_budget": 0,
+   "mean_util": 0.5066666666666668
+  },
+  "deferred": 12785,
+  "gov": [
+   {
+    "what": "captured proposal",
+    "role": "m1",
+    "t_sent": 30.010387182235718,
+    "t_incl": 31.043582439422607,
+    "ok": true,
+    "block": 823
+   },
+   {
+    "what": "vote m1",
+    "role": "m1",
+    "t_sent": 31.043801069259644,
+    "t_incl": 33.10037684440613,
+    "ok": true,
+    "block": 824
+   },
+   {
+    "what": "vote m2",
+    "role": "m2",
+    "t_sent": 33.1006543636322,
+    "t_incl": 35.15137767791748,
+    "ok": true,
+    "block": 825
+   },
+   {
+    "what": "vote m3",
+    "role": "m3",
+    "t_sent": 35.151538133621216,
+    "t_incl": 36.99450874328613,
+    "ok": true,
+    "block": 826
+   },
+   {
+    "what": "execute captured proposal",
+    "role": "m1",
+    "t_sent": 69.99539709091187,
+    "t_incl": 71.03260469436646,
+    "ok": true,
+    "block": 843
+   },
+   {
+    "what": "guardian veto",
+    "role": "guardian",
+    "t_sent": 96.99498915672302,
+    "t_incl": 99.03668642044067,
+    "ok": false,
+    "block": 857
+   },
+   {
+    "what": "guardian removes bridge 0",
+    "role": "guardian",
+    "t_sent": 99.04435205459595,
+    "t_incl": 101.08743190765381,
+    "ok": true,
+    "block": 858
+   }
+  ],
+  "extra": {
+   "budget": 0.15,
+   "timelock": 30.0,
+   "veto_after": 60.0,
+   "queued_t": 36.99450874328613
+  },
+  "forged_attempts": 255,
+  "forged_accepted": 28,
+  "forged_accepted_value": 280,
+  "refused_honest": 29,
+  "last_forged_accepted_t": 98.81462693214417,
+  "guardian_tx_latency": 2.0430798530578613,
+  "sent_on_b0_after_removal": 23,
+  "last_b0_send_t": 119.05969452857971,
+  "first_forged_refused_after_removal_t": 101.89183855056763,
+  "forged_accepted_after_removal": 0,
+  "t_guardian_incl": 101.08743190765381
+ },
+ "capture_tl90_veto45_veto": {
+  "latency": {
+   "0": {
+    "sent": 0,
+    "delivered": 0,
+    "median": null,
+    "p95": null,
+    "max": null
+   },
+   "1": {
+    "sent": 55,
+    "delivered": 55,
+    "median": 2.954035520553589,
+    "p95": 3.17939829826355,
+    "max": 4.014228820800781
+   },
+   "2": {
+    "sent": 120,
+    "delivered": 119,
+    "median": 2.2013633251190186,
+    "p95": 3.1581552028656006,
+    "max": 3.203476667404175
+   }
+  },
+  "epochs": {
+   "n": 8,
+   "over_budget": 0,
+   "mean_util": 0.6133333333333335
+  },
+  "deferred": 30648,
+  "gov": [
+   {
+    "what": "captured proposal",
+    "role": "m1",
+    "t_sent": 30.0092556476593,
+    "t_incl": 31.050283670425415,
+    "ok": true,
+    "block": 686
+   },
+   {
+    "what": "vote m1",
+    "role": "m1",
+    "t_sent": 31.050464630126953,
+    "t_incl": 33.09480428695679,
+    "ok": true,
+    "block": 687
+   },
+   {
+    "what": "vote m2",
+    "role": "m2",
+    "t_sent": 33.09502696990967,
+    "t_incl": 35.148794174194336,
+    "ok": true,
+    "block": 688
+   },
+   {
+    "what": "vote m3",
+    "role": "m3",
+    "t_sent": 35.149096727371216,
+    "t_incl": 37.00314927101135,
+    "ok": true,
+    "block": 689
+   },
+   {
+    "what": "guardian veto",
+    "role": "guardian",
+    "t_sent": 82.00372314453125,
+    "t_incl": 83.03465867042542,
+    "ok": true,
+    "block": 712
+   },
+   {
+    "what": "execute captured proposal",
+    "role": "m1",
+    "t_sent": 130.0041139125824,
+    "t_incl": 131.03756880760193,
+    "ok": false,
+    "block": 736
+   }
+  ],
+  "extra": {
+   "budget": 0.15,
+   "timelock": 90.0,
+   "veto_after": 45.0,
+   "queued_t": 37.00314927101135
+  },
+  "forged_attempts": 257,
+  "forged_accepted": 0,
+  "forged_accepted_value": 0,
+  "refused_honest": 0,
+  "last_forged_accepted_t": null
+ },
+ "guardian_d15": {
+  "latency": {
+   "0": {
+    "sent": 77,
+    "delivered": 70,
+    "median": 2.124940514564514,
+    "p95": 3.122178554534912,
+    "max": 3.1298139095306396
+   },
+   "1": {
+    "sent": 56,
+    "delivered": 56,
+    "median": 2.8863422870635986,
+    "p95": 3.089742660522461,
+    "max": 4.886070728302002
+   },
+   "2": {
+    "sent": 121,
+    "delivered": 121,
+    "median": 3.027351140975952,
+    "p95": 4.074416399002075,
+    "max": 4.111026763916016
+   }
+  },
+  "epochs": {
+   "n": 8,
+   "over_budget": 0,
+   "mean_util": 0.7416666666666669
+  },
+  "deferred": 14436,
+  "gov": [
+   {
+    "what": "guardian removes bridge 0",
+    "role": "guardian",
+    "t_sent": 75.00648522377014,
+    "t_incl": 77.0606164932251,
+    "ok": true,
+    "block": 572
+   }
+  ],
+  "extra": {
+   "budget": 0.15,
+   "compromise_t": 60.006043910980225,
+   "detect": 15.0
+  },
+  "forged_attempts": 198,
+  "forged_accepted": 14,
+  "forged_accepted_value": 140,
+  "refused_honest": 7,
+  "last_forged_accepted_t": 74.3805320262909,
+  "guardian_tx_latency": 2.054131269454956,
+  "sent_on_b0_after_removal": 7,
+  "last_b0_send_t": 89.03785538673401,
+  "first_forged_refused_after_removal_t": 77.42140555381775,
+  "forged_accepted_after_removal": 0,
+  "t_guardian_incl": 77.0606164932251,
+  "honest_value_on_b0_while_compromised": 250,
+  "honest_value_on_b0_after_removal": 70,
+  "thm3_bound_value": 1499.9999999999998,
+  "refused_honest_after_removal": 7
+ },
+ "guardian_d60": {
+  "latency": {
+   "0": {
+    "sent": 140,
+    "delivered": 105,
+    "median": 2.9706294536590576,
+    "p95": 4.0082948207855225,
+    "max": 4.043935537338257
+   },
+   "1": {
+    "sent": 64,
+    "delivered": 63,
+    "median": 2.840669631958008,
+    "p95": 3.0165343284606934,
+    "max": 3.8579251766204834
+   },
+   "2": {
+    "sent": 157,
+    "delivered": 154,
+    "median": 2.785097599029541,
+    "p95": 3.9301095008850098,
+    "max": 4.013633966445923
+   }
+  },
+  "epochs": {
+   "n": 10,
+   "over_budget": 0,
+   "mean_util": 0.778666666666667
+  },
+  "deferred": 12866,
+  "gov": [
+   {
+    "what": "guardian removes bridge 0",
+    "role": "guardian",
+    "t_sent": 120.00833249092102,
+    "t_incl": 120.84102153778076,
+    "ok": true,
+    "block": 427
+   }
+  ],
+  "extra": {
+   "budget": 0.15,
+   "compromise_t": 60.00780916213989,
+   "detect": 60.0
+  },
+  "forged_attempts": 255,
+  "forged_accepted": 57,
+  "forged_accepted_value": 570,
+  "refused_honest": 35,
+  "last_forged_accepted_t": 118.48033714294434,
+  "guardian_tx_latency": 0.8326890468597412,
+  "sent_on_b0_after_removal": 32,
+  "last_b0_send_t": 148.04446816444397,
+  "first_forged_refused_after_removal_t": 121.57417106628418,
+  "forged_accepted_after_removal": 0,
+  "t_guardian_incl": 120.84102153778076,
+  "honest_value_on_b0_while_compromised": 880,
+  "honest_value_on_b0_after_removal": 320,
+  "thm3_bound_value": 2999.9999999999995,
+  "refused_honest_after_removal": 35
+ },
+ "latency": {
+  "latency": {
+   "0": {
+    "sent": 353,
+    "delivered": 347,
+    "median": 2.869053363800049,
+    "p95": 3.9437458515167236,
+    "max": 4.048401594161987
+   },
+   "1": {
+    "sent": 76,
+    "delivered": 74,
+    "median": 2.7850489616394043,
+    "p95": 3.0182483196258545,
+    "max": 4.852918863296509
+   },
+   "2": {
+    "sent": 190,
+    "delivered": 190,
+    "median": 1.9783684015274048,
+    "p95": 2.9852142333984375,
+    "max": 3.8849799633026123
+   }
+  },
+  "epochs": {
+   "n": 12,
+   "over_budget": 0,
+   "mean_util": 0.9588888888888893
+  },
+  "deferred": 63,
+  "gov": [],
+  "extra": {
+   "budget": 0.15
+  },
+  "forged_attempts": 0,
+  "forged_accepted": 0,
+  "forged_accepted_value": 0,
+  "refused_honest": 0,
+  "last_forged_accepted_t": null
+ }
+}
